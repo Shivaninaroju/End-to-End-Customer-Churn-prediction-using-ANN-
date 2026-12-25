@@ -1,0 +1,8 @@
+# Development, notebook, testing, and linting dependencies
+-r requirements.txt
+
+tensorboard>=2.15.0,<2.16.0
+matplotlib>=3.8.0,<4.0.0
+jupyter>=1.0.0,<2.0.0
+pytest>=8.0.0,<10.0.0
+ruff>=0.6.0,<1.0.0
